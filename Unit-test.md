@@ -58,6 +58,11 @@ org.springframework.test.web
 
 @InjectMocks : 테스트된 객체에 모의 필드를 자동으로 주입
 
+@RunWith(MockitoJUnitRunner.class) :Mock 객체를 사용하기 위한 어노테이션으로 JUnit4에서 사용 
+
+@ExtendWith(MockitoExtension.class):Mock 객체를 사용하기 위한 어노테이션으로 JUnit5에서 사용 
+
+
 ! 다른 어노테이션 추가 예정
 
 ***
