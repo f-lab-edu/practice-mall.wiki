@@ -51,6 +51,15 @@ org.springframework.test.util
 org.springframework.test.web
 
 
+[ Mockito 라이브러리의 주석 ]
+
+@Mock : 모의 객체 생성 
+
+
+@InjectMocks : 테스트된 객체에 모의 필드를 자동으로 주입
+
+! 다른 어노테이션 추가 예정
+
 ***
 
 ### 통합테스트 작성
