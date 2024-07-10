@@ -63,7 +63,7 @@ org.springframework.test.web
 @ExtendWith(MockitoExtension.class):Mock 객체를 사용하기 위한 어노테이션으로 JUnit5에서 사용 
 
 
-@MockBean
+@MockBean : @Mock의 경우 단일 클래스와 해당 메서드에 초점을 맞춘 단위테스트 하는경우 @MockBean은 통합테스트에 주로 사용되면서  컨트롤러 단위 테스트에 사용
 
 
 ! 다른 어노테이션 추가 예정
@@ -85,5 +85,9 @@ org.springframework.test.web
 
 ### Controller , Service Unit Test
 
+controller : 컨트롤러는 들어오는 HTTP 요청을 처리하고 HTTP 응답을 보내는 역할을 주로하기 때문에 올바른 경로로 적절한 작업이 호출되는지 
+작업이 올바른 보기나 응답 유형을 반환하는지 확인해야한다. 
+
+service : 서비스는 애플리케이션의 핵심 비즈니스 로직을 구현하기에 기능 테스트 각 메서드에서 올바른 데이터를 반환하는지 확인한다. 또한 데이터가 잘 변경되는지 확인한다. 
 
 @WebMvcTest : REST 컨트롤러를 사용한 단위 테스트
