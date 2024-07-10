@@ -60,4 +60,4 @@ org.springframework.test.web
 
 스프링 컨테이너를 띄워야하기 때문에 시간이 소요
 
-스프링부트에서는 @SpringBootTest 어노테이션을 사용하여 통합 테스트를 작성한다. 
+스프링부트에서는 @SpringBootTest, @WebMvcTest 어노테이션을 사용하여 통합 테스트를 작성한다. 
