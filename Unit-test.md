@@ -63,7 +63,13 @@ org.springframework.test.web
 @ExtendWith(MockitoExtension.class):Mock 객체를 사용하기 위한 어노테이션으로 JUnit5에서 사용 
 
 
+@MockBean
+
+
 ! 다른 어노테이션 추가 예정
+
+
+@WebMvcTest : 
 
 ***
 
@@ -74,4 +80,10 @@ org.springframework.test.web
 
 스프링 컨테이너를 띄워야하기 때문에 시간이 소요
 
-스프링부트에서는 @SpringBootTest, @WebMvcTest 어노테이션을 사용하여 통합 테스트를 작성한다. 
+스프링부트에서는 @SpringBootTest 어노테이션을 사용하여 통합 테스트를 작성한다. 
+
+
+### Controller , Service Unit Test
+
+
+@WebMvcTest : REST 컨트롤러를 사용한 단위 테스트
