@@ -114,6 +114,8 @@ service : 서비스는 애플리케이션의 핵심 비즈니스 로직을 구�
 @WebMvcTest, @SpringBootTest와 같은 테스트를 사용하면 Service만을 테스트하기가 어렵기 때문에 @ExtendWith(MockitoExtension.class) 활용해
 Mockito 를 사용하게 된다.
 
+- Service 내에 의존하고 있는 Mapper를 @Mock으로 선언하면 Mapper Bean에 의존하지 않고 테스트가 가능해진다.
+- Service 를 @InjectMocks로 선언함으로써, @Mock으로 선언된 가짜 객체들을 의존한 Service 객체가 생성된다.
 
 
 ### Mockito
