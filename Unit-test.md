@@ -110,7 +110,9 @@ service : 서비스는 애플리케이션의 핵심 비즈니스 로직을 구�
 @Mock 는 Mockito 라이브러리에서 제공하는 Mock 객체를 생성하기 위한 어노테이션이고 스프링 컨텍스트에 Mock 객체를 등록하는 어노테이션으로, 실제로 빈으로 등록되며 스프링에서 관리 
 
 ### Controller 
-[Service 상세]
+### Service 
+@WebMvcTest, @SpringBootTest와 같은 테스트를 사용하면 Service만을 테스트하기가 어렵기 때문에 @ExtendWith(MockitoExtension.class) 활용해
+Mockito 를 사용하게 된다.
 
 
 
