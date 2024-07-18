@@ -13,6 +13,6 @@
 
 ### 로깅하는 방법 
 1. system.out.print()
-2. 
+2. java.util.logging
 3. logging 외부 라이브러리 
 
