@@ -14,5 +14,12 @@
 ### 로깅하는 방법 
 1. system.out.print()
 2. java.util.logging
-3. logging 외부 라이브러리 
+3. logging 외부 라이브러리 SLF4J
+
+-> 최종 SLF4J를 사용하기로 함
+
+[!이유]
+
+
+
 
