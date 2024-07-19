@@ -34,6 +34,23 @@ System.out.print은 이러한  로그 출력 레벨에 따른 출력 기능을 
 
 2. java.util.logging.Logger
 
+java언어의 java.util.logging 패키지에 속해있는 로깅용 유틸 클래스로
+외부 라이브러리 사용이 필요 없으며 파일이나 콘솔에 로그 내용을 출력할 수 있다.
+
+7개로 분리된 Level별로 로그를 지원한다. 
+|로그레벨|설명|
+|:---|:---|
+|ALL|모든 메세지를 기록해야함을 나타냄|
+|CONFIG||
+|FINE||
+|FINER||
+|FINEST||
+|INFO||
+|OFF||
+|SEVERE||
+|WARNING||
+
+
 3. Log4J, log4j2
 
 4. Logback
