@@ -66,6 +66,10 @@ Log4J를 개선해서 나온 것이 log4j2
 
 4. Logback
 
+- log4j 보다 향상되고 가장 널리 사용되고 있는 Java 로깅 라이브러리 
+- slf4j의 구현체로써 SpringBoot의 기본 log로 사용 spring-boot-starter-web안에 spring-boot-starter-logging의 logback이 기본적으로 포함되어 있어서 별다른 dependency 추가 없이 사용할 수 있다. 
+
+
 5. SLF4j
 
 Simple Logging Facade for Java 는 ava.util.logging, logback 및 log4j와 같은 다양한 로깅 프레임 워크에 대한 추상화(인터페이스) 역할을 하는 라이브러리
@@ -88,9 +92,21 @@ logger의 추상체로써, 인터페이스 이므로 SLF4j 인터페이스를 �
 |TRACE|DEBUG보다 더 자세하며, 어플리케이션 문제해결을 확인해야하는 경우 사용||
 [!]설정한 레벨에 하위레벨은 기록되지 않는다. 예를 들어 INFO 레벨을 설정하면 FATAL,ERROR,WARN 로그레벨만 기록
 
+
+***
+java.util.logging vs log4j
+
+***
+
+
 -> 최종 SLF4J를 사용하기로 함
 
 [!이유]
+System.out.println() 의 경우 위와 같은 이유로 로깅으로 사용하기 좋지 않다. 
+따라서 java.util.logging 또는 Slf4j 사용해야하는데 
+Slf4j는 인터페이스(로깅프레임워크:logback, log4j2등 )로 다양한 구현체를 사용해 활용할 수 있으므로 선택 
+
+ 
 
 
 
