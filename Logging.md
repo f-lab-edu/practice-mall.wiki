@@ -32,8 +32,14 @@ System.out.print은 이러한  로그 출력 레벨에 따른 출력 기능을 
 <img width="388" alt="스크린샷 2024-07-19 오후 7 07 51" src="https://github.com/user-attachments/assets/9715c181-c7ae-4e1c-abfa-034c79c4d5a2">
 
 
-2. java.util.logging
-3. logging 외부 라이브러리 SLF4J
+2. java.util.logging.Logger
+
+3. Log4J, log4j2
+
+4. Logback
+
+5. SLF4j
+출처: https://0soo.tistory.com/241 [Lifealong:티스토리]
 
 -> 최종 SLF4J를 사용하기로 함
 
