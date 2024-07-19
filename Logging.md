@@ -45,23 +45,38 @@ java언어의 java.util.logging 패키지에 속해있는 로깅용 유틸 클�
 |ALL|모든 메세지를 기록해야함을 나타냄|
 |CONFIG|정적구성 메세지에 대해 기록|
 |FINE|추적 정보를 제공하는 메세지|
-|FINER|자세한 추적 메세지|
+|FINER|자세한 추적 메세지 Debug|
 |FINEST||
 |INFO|정보 차원으로 제공되는 메세지|
 |OFF|로깅을 끄는 기능|
 |SEVERE|심각한 실패를 나타내는 메세지|
 |WARNING|잠재적인 문제를 나타내는 메세지|
 
+- 장점 : 외부라이브러리 사용없이 로깅 
+- 단점 : 다른 라이브러리와 비교했을 때 속도가 느리다**(!확인이 필요!)**
 
 3. Log4J, log4j2
+
+Apache 의 java기반 로깅프레임워크
+
+Log4J 의 구성
+
+
+Log4J를 개선해서 나온 것이 log4j2
 
 4. Logback
 
 5. SLF4j
 
+Simple Logging Facade for Java 는 ava.util.logging, logback 및 log4j와 같은 다양한 로깅 프레임 워크에 대한 추상화(인터페이스) 역할을 하는 라이브러리
+
+logger의 추상체로써, 인터페이스 이므로 SLF4j 인터페이스를 사용해서 로깅하게 되면 구현체만 갈아 끼우면 logback이나 log4j등으로 마이그레이션 할 수 있다.
+구현체로는 logback, log4j2 등
+
+
 여러 로깅프레임워크를 연결시켜줌 
 브릿지 기능을 제공 (SLF4j를 이용하는 것처럼 함)
-기본 구현체는 Logback
+
 
 |로그레벨|설명||
 |:---|:---|:---|
