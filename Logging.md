@@ -106,6 +106,10 @@ System.out.println() 의 경우 위와 같은 이유로 로깅으로 사용하�
 따라서 java.util.logging 또는 Slf4j 사용해야하는데 
 Slf4j는 인터페이스(로깅프레임워크:logback, log4j2등 )로 다양한 구현체를 사용해 활용할 수 있으므로 선택 
 
+
+
+### logback.yaml
+
  
 
 
